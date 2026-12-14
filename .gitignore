@@ -1,0 +1,5 @@
+.vercel
+
+*.pdf
+dist/
+.DS_Store
